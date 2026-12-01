@@ -1,5 +1,3 @@
-# 테스트케이스 1개가 통과가 안됨
-
 T = int(input())
 
 for tc in range(1, T + 1):
@@ -8,6 +6,7 @@ for tc in range(1, T + 1):
     A = list(map(int, input().split())) # 원소 개수 N
     B = list(map(int, input().split())) # 원소 개수 M
     
+    A.sort()
     count = 0
     
     for target in B:

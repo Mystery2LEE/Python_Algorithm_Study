@@ -104,7 +104,7 @@ def divide_products(m_src, m_dst):
     products = belts[m_src][:here]
     belts[m_src] = belts[m_src][here:]
     belts[m_dst] = products + belts[m_dst]
-     
+    
     print(len(belts[m_dst]))
     return
 
