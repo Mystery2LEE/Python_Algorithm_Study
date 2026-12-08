@@ -15,7 +15,7 @@ for j in range(N, 2 * N):
 
 result = 0
 for day in range(1, R + 1):
-    for j in range(1, 2 * N):          
+    for j in range(1, 2 * N):       
         q = tree[j] if j >= N else tree[j][0 if day % 2 else 1]
         if not q:
             continue
